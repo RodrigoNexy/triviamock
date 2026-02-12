@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+button, a, [role="button"] {
+  cursor: pointer;
+}
+
+.scrollbar-filtro {
+  scrollbar-color: #94a3b8 #e2e8f0;
+  scrollbar-width: thin;
+}
+
+.scrollbar-filtro::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scrollbar-filtro::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+
+.scrollbar-filtro::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.scrollbar-filtro::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.scrollbar-filtro::-webkit-scrollbar-button {
+  display: none;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.btn-azul {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  height: 40px;
+  border-radius: 5px;
+  background-image: linear-gradient(108.579deg, rgb(0, 128, 198), rgb(0, 78, 120));
+  color: white;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-azul:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.btn-azul:active:not(:disabled) {
+  filter: brightness(0.95);
+}
+
+.btn-azul:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
